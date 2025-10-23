@@ -19,5 +19,7 @@ import { EmailMessage } from 'cloudflare:email';
 
 export const load = (async ({platform}) => {
     console.log({email: platform?.env.SEND_EMAIL})
+	const xd = sendMessage('title', 'content')
+	console.log({xd})
     return {};
 }) satisfies LayoutServerLoad;
